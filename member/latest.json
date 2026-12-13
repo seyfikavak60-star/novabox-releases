@@ -2,11 +2,11 @@
   "schema": 1,
   "available": true,
   "packageName": "com.novabox.tv",
-  "versionCode": 756,
-  "versionName": "1.03.10",
-  "sizeBytes": 39251697,
-  "sha256": "d56a4c67cda9c8fd1e9f6ac3fa7ea193576c74a260b0d4a359423c2e2d7edb48",
-  "url": "https://github.com/seyfikavak60-star/novabox-releases/releases/download/v1.03.10-756/novabox-756-1.03.10.apk",
+  "versionCode": 758,
+  "versionName": "1.03.11",
+  "sizeBytes": 42792545,
+  "sha256": "b93de8b9a58db2a51c38f8ee97610d7861df21b3cf55a19d5693ece71c4e57ad",
+  "url": "https://github.com/seyfikavak60-star/novabox-releases/releases/download/v1.03.11-758/novabox-758-1.03.11.apk",
   "minSdk": 24,
   "abis": [
     "arm64-v8a",
@@ -14,5 +14,5 @@
     "x86",
     "x86_64"
   ],
-  "minimumVersionCode": 756
+  "minimumVersionCode": 758
 }
